@@ -1,1 +1,1 @@
-Welcome to the permguard wiki!
+Welcome to the Permguard wiki!
